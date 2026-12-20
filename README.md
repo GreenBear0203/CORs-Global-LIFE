@@ -1,2 +1,2 @@
 # CORs-Global-LIFE
-COR's Global LIFEのイベント中に使用したスライドをまとめたサイト
+COR's Global LIFEのイベント中に使用したスライド等をまとめたサイト
